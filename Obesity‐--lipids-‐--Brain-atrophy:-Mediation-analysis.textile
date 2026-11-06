@@ -32,5 +32,5 @@ Bootstrap based targeted structural validation phase
 Spatial lipidomics of the human brain: systematic review of current state and future perspectives
 https://www.nature.com/articles/s41380-026-03793-z
 
-<img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/ff4d6dfe-46f5-4be9-81fa-396f431a5002" />
-<img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/afa7beb7-7a73-49fe-9cb5-89a4c8b649ec" />
+<img width="2000" height="800" alt="image" src="https://github.com/user-attachments/assets/ff4d6dfe-46f5-4be9-81fa-396f431a5002" />
+<img width="2000" height="800" alt="image" src="https://github.com/user-attachments/assets/afa7beb7-7a73-49fe-9cb5-89a4c8b649ec" />
