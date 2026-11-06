@@ -1,0 +1,30 @@
+Obesity -> Lipids -> CtxPheno
+
+Additional metabolite-specific covariates
+• ‘Years’: years between brain MRI and blood drawing for metabolomic analysis
+• ‘Fasting duration’: hours between the last meal and blood draw for metabolomic analysis (if available)
+• Cohort specific covariates: e.g.,batch, etc. 
+• Additional covariates:
+1. statin treatment (yes/no)
+3. current smoking (yes/no) 
+4. estimated glomerular filtration rate, eGFR (mL/min per 1.73 m2)
+https://www.niddk.nih.gov/health-information/communication-programs/nkdep/laboratory-evaluation/glomerular-filtration-rate-calculators 
+
+Association analyses  
+• Linear regression models will be fitted to the standardized obesity, brain outcome and metabolite measures (within each platform separately). 
+
+
+Fit base- and fully adjusted models within:
+• all participants at midlife not underweight will be the primary cohort
+• all participants at midlife not underweight will be the primary cohort (stratified-by-APOE)
+• age-group stratified
+• age-group stratified
+
+Sobel test - "All-cohort" screening 
+Identify lipids -> across all cohorts
+
+Targeted, Pruned Validation" 
+Bootstrap based targeted structural validation phase 
+
+Spatial lipidomics of the human brain: systematic review of current state and future perspectives
+https://www.nature.com/articles/s41380-026-03793-z
