@@ -13,17 +13,6 @@ https://www.niddk.nih.gov/health-information/communication-programs/nkdep/labora
 Association analyses  
 • Linear regression models will be fitted to the standardized obesity, brain outcome and metabolite measures (within each platform separately). 
 
-<img width="844" height="153" alt="image" src="https://github.com/user-attachments/assets/86487157-95c5-427c-9d80-f3c54095eb60" />
-
-Fit base- and fully adjusted models within:
-• all participants at midlife not underweight will be the primary cohort
-• all participants at midlife not underweight will be the primary cohort (stratified-by-APOE)
-• age-group stratified (younger/mid-life/older)
-• bmi-group stratified (underweignt/normal-higher weight)
-• ethnicity-stratified
-• ancestry-stratified
-
-
 Sobel test - "All-cohort" screening 
 Identify lipids -> across all cohorts
 
@@ -32,4 +21,5 @@ Bootstrap based targeted structural validation phase
 
 Spatial lipidomics of the human brain: systematic review of current state and future perspectives
 https://www.nature.com/articles/s41380-026-03793-z
+<img width="842" height="223" alt="image" src="https://github.com/user-attachments/assets/6731cccc-9a8c-4fde-88bd-d9005c50c555" />
 <img width="844" height="153" alt="image" src="https://github.com/user-attachments/assets/d2c7f266-233a-40d4-a5f6-387e23833c43" />
